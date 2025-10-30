@@ -1,0 +1,11 @@
+Batch,Student,Lab1,Lab2,Lab3,Lab4,Predictions,Confidence
+B2,Student 25,40,36,35,41,PASS,1
+B1,Student 5,45,48,39,43,PASS,1
+B2,Student 21,10,14,25,22,FAIL,0
+B1,Student 3,45,43,48,39,✅ PASS,1
+B2,Student 20,10,13,23,27,❌ FAIL,0
+B2,Student 20,10,13,23,27,❌ FAIL,0
+B2,Student 25,45,49,46,48,✅ PASS,1.0
+B1,Student 4,28,35,30,39,✅ PASS,0.98
+B1,Student 4,28,35,30,39,✅ PASS,0.98
+B1,Student 4,28,35,30,39,✅ PASS,0.98
